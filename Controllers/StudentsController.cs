@@ -15,14 +15,13 @@ namespace StudentDirectoryAPI.Controllers
             new Student { Id = 3, Name = "Kumar", Department = "IT" }
         };
 
-        // GET: api/students
+      
         [HttpGet]
         public IActionResult GetAllStudents()
         {
             return Ok(students);
         }
 
-        // GET: api/students/1
         [HttpGet("{id}")]
         public IActionResult GetStudentById(int id)
         {
@@ -36,7 +35,7 @@ namespace StudentDirectoryAPI.Controllers
             return Ok(student);
         }
 
-        // POST: api/students
+       
         [HttpPost]
         public IActionResult AddStudent(Student student)
         {
@@ -45,7 +44,7 @@ namespace StudentDirectoryAPI.Controllers
             return StatusCode(201, student);
         }
 
-        // DELETE: api/students/1
+       
         [HttpDelete("{id}")]
         public IActionResult DeleteStudent(int id)
         {
